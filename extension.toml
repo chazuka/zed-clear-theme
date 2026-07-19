@@ -1,0 +1,7 @@
+id = "clear"
+name = "Clear"
+version = "0.1.0"
+schema_version = 1
+authors = ["chazuka <hello@komang.id>"]
+description = "Calm blue-gray theme for Zed, dark and light. Ported from the macOS Terminal 'Clear Dark' profile."
+repository = "https://github.com/chazuka/zed-clear-theme"
